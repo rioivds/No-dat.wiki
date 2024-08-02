@@ -18,6 +18,9 @@ Tras esto se tendrá una carpeta con todo el proyecto y sus respectivas versione
 git pull
 ```
 
+2. Usando un archivo comprimido:
+En caso de no usar git, el repositorio puede ser descargado como un archivo comprimido (.zip) desde [github](https://github.com/rioivds/No-dat), opción disponible desde el menú `Code` (opción `Descargar zip`)
+
 ## 1: Instalación de python
 La aplicación esta hecha con  el framework de Python [Django](https://www.djangoproject.com/), por lo que es necesario instalar estos dos últimos.
 Para instalar Python se puede usar la [página oficial](https://www.python.org/) (recomendado) o instalarlo via winget. Para esta última se debe usar el siguiente comando:
