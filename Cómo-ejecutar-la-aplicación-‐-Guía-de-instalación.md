@@ -35,7 +35,7 @@ Una vez hecho esto, se puede confirmar la instalación ejecutando el comando `py
 Una vez instalado python será necesario descargar todos los paquetes y librerias usados por la aplicación, lo cual se puede hacer mediante el suguiente comando (es necesario verificar la instalación de [pip](https://pypi.org/project/pip/) previamente):
 
 ```console
-pip install django pandas openpyxl jsonify mysqlclient requests
+pip install django pandas openpyxl jsonify mysqlclient requests pypdf2
 ```
 
 Ádemas, es necesario que el equipo tenga instalada una versión de [MYSQL](https://www.mysql.com/) para el correcto funcionamiento del sistema.
@@ -55,7 +55,7 @@ python server/manage.py migrate --run-syncdb
 python server/manage.py migrate
 ```
 
-## 3.5: Crear un súper usuario
+### 3.5: Crear un súper usuario
 Puede ser conveniente crear un súper usuario (normalmente llamado root) antes de ejecutar la aplicación. Para hacer esto se debe ejecutar el siguiente comando y seguir las instrucciones:
 
 ```console
